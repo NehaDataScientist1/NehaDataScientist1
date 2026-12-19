@@ -1,12 +1,14 @@
 <div align="center">
 
-# NEHA GHUMRE
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:24104f,70:512da8,100:00e5ff&height=210&section=header&text=NEHA%20GHUMRE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20GENERATIVE%20AI%20%7C%20AGENTIC%20SYSTEMS&descAlignY=57&descSize=16" width="100%" alt="Neha Ghumre — AI and Agentic AI"/>
 
-### AI / Generative AI / Agentic AI Engineer
+# `> Hello, World! I'm Neha` 👋
 
-**Building intelligent applications with LLMs, RAG, agentic workflows and Python.**
+### AI & Agentic AI Engineer | Generative AI | LLMs | RAG
 
-[![GitHub](https://img.shields.io/badge/GitHub-NehaDataScientist1-181717?style=for-the-badge&logo=github)](https://github.com/NehaDataScientist1)
+**Engineering intelligence. Building useful AI systems.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-NehaDataScientist1-111827?style=for-the-badge&logo=github)](https://github.com/NehaDataScientist1)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)](https://platform.openai.com/)
 [![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)](https://www.langchain.com/)
@@ -15,48 +17,78 @@
 
 ---
 
-## ◈ About
+## `01 // ABOUT ME`
 
-AI and Data Science professional focused on building practical Generative AI and Agentic AI solutions. Exploring LLM-powered applications, retrieval-augmented generation, orchestration, tool use and applied machine learning.
+I work across AI/ML, Generative AI and Agentic AI, with a focus on practical applications using large language models, retrieval-augmented generation and agent orchestration.
 
-- **Core areas:** Generative AI, LLMs, Agentic AI, RAG, prompt engineering and Python.
-- **Frameworks & tools:** LangChain, LangGraph, OpenAI APIs, vector databases, Streamlit and Git.
-- **Interests:** Multi-agent systems, Model Context Protocol (MCP), evaluation, reliable AI applications and applied AI engineering.
+- 🔭 Exploring: **Agentic AI, RAG, LLM applications and MCP**
+- 🧠 Core areas: **Python, LangChain, LangGraph, prompt engineering and AI application development**
+- 🏗️ Portfolio: **Hands-on notebooks, experiments and project implementations**
+- 🎯 Focus: **Building reliable, useful and well-documented AI applications**
 
-## ◈ Featured Projects
+> *Turning ideas into intelligent systems — one experiment at a time.*
 
-### 01 — Agentic AI Experiments
+## `02 // TECH STACK`
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Generative%20AI-7B2FF7?style=flat-square" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/LLMs-00B8D9?style=flat-square" alt="LLMs"/>
+  <img src="https://img.shields.io/badge/RAG-512DA8?style=flat-square" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Agentic%20AI-7B2FF7?style=flat-square" alt="Agentic AI"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI"/>
+  <img src="https://img.shields.io/badge/LangChain-00B8D9?style=flat-square" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-512DA8?style=flat-square" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+</p>
+
+## `03 // FEATURED PROJECTS`
+
+**01 — AgenticAI**
+
 Agent, LLM and application experiments across LangGraph, LangChain, CrewAI and related tools. Includes independent demos and notebooks.
-[Explore repository →](https://github.com/NehaDataScientist1/AgenticAI)
 
-### 02 — Enterprise RAG Advanced
+[Explore AgenticAI →](https://github.com/NehaDataScientist1/AgenticAI)
+
+**02 — Enterprise-RAG-Advanced**
+
 Notebook experiments exploring retrieval-augmented generation and multimodal retrieval workflows.
-[Explore repository →](https://github.com/NehaDataScientist1/Enterprise-RAG-Advanced)
 
-### 03 — GoaBnB Trip Planner
-A multi-page Streamlit travel-planning and simulated booking demo. This repository is a travel application project; it is not presented as an MCP server implementation.
-[Explore repository →](https://github.com/NehaDataScientist1/MCP-Servers-and-AI-Agents)
+[Explore Enterprise-RAG-Advanced →](https://github.com/NehaDataScientist1/Enterprise-RAG-Advanced)
 
-### 04 — Generative AI Lab
+**03 — GoaBnB Trip Planner**
+
+A multi-page Streamlit travel-planning and simulated booking demo. The repository name references MCP, but this documented project is a travel application rather than an MCP server implementation.
+
+[Explore GoaBnB Trip Planner →](https://github.com/NehaDataScientist1/MCP-Servers-and-AI-Agents)
+
+**04 — Generative AI Lab**
+
 OpenAI API and LangChain learning notebooks covering LLM application patterns and practical experiments.
-[Explore repository →](https://github.com/NehaDataScientist1/GEN_AI)
 
-### 05 — Machine Learning
+[Explore GEN_AI →](https://github.com/NehaDataScientist1/GEN_AI)
+
+**05 — Machine Learning**
+
 Student marks prediction notebook and Flask demonstration.
-[Explore repository →](https://github.com/NehaDataScientist1/Machine-learning)
 
-## ◈ Technical Focus
+[Explore Machine-learning →](https://github.com/NehaDataScientist1/Machine-learning)
 
-`Python` · `Generative AI` · `LLMs` · `Agentic AI` · `RAG` · `Prompt Engineering` · `OpenAI API` · `LangChain` · `LangGraph` · `Vector Databases` · `Streamlit` · `Machine Learning`
+## `04 // CURRENT FOCUS`
 
-## ◈ Current Direction
+- Developing practical GenAI and LLM application skills.
+- Exploring agent orchestration, tool calling and MCP.
+- Improving retrieval workflows and documentation.
+- Learning to make AI applications more testable, maintainable and useful.
 
-Deepening hands-on expertise in production-oriented GenAI engineering: retrieval quality, agent orchestration, tool calling, evaluation, observability, security and efficient inference.
+## `05 // LET'S CONNECT`
 
----
+I'm interested in connecting with AI engineers, developers and people building meaningful AI products.
 
 <div align="center">
 
-*Curiosity → Experiments → Reliable AI systems*
+**`BUILD • EXPERIMENT • LEARN • ITERATE`**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,45:512da8,100:090014&height=100&section=footer" width="100%" alt="Neon cyan and purple footer"/>
 
 </div>
