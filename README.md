@@ -4,7 +4,7 @@
 
 # `> Hello, World! I'm Neha` 👋
 
-### AI/ML & Data Science Professional | Generative AI | Agentic AI Engineer
+###  Generative AI | Agentic AI Engineer | AI Security, AI/ML & Data Science Professional
 
 **7+ years across AI/ML and Data Science, with hands-on work in GenAI, LLMs, RAG and agentic applications.**
 
