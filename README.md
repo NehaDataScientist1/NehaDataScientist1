@@ -13,6 +13,7 @@
 ![Generative AI](https://img.shields.io/badge/Generative_AI-7B2FF7?style=for-the-badge)
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-512DA8?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-00B8D9?style=for-the-badge)
+![AI Security](https://img.shields.io/badge/AI_Security_Foundations-DC6B35?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-7B2FF7?style=for-the-badge)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
@@ -32,6 +33,7 @@ My work includes building and experimenting with LLM-powered applications, retri
 - **Generative AI & LLMs:** Prompt engineering, model integrations, embeddings, multimodal AI and LLM application development.
 - **RAG & Knowledge Retrieval:** Document processing, chunking, vector embeddings, retrieval, vector search and reranking concepts.
 - **Agentic AI & MCP:** Agent workflows, orchestration, tool calling, stateful graphs and Model Context Protocol integrations.
+- **AI Security:** Building foundational knowledge of security considerations for AI systems and LLM-powered applications.
 - **Application Development:** Python-based AI applications, notebooks, APIs and interactive demos.
 
 > *Turning data and AI capabilities into practical, intelligent applications.*
@@ -60,6 +62,12 @@ My work includes building and experimenting with LLM-powered applications, retri
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-222222?style=flat-square)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-444444?style=flat-square)
+
+### AI Security & Responsible AI — Foundations
+
+![AI Security Basics](https://img.shields.io/badge/AI_Security_Basics-DC6B35?style=flat-square)
+
+Foundational understanding of security considerations relevant to AI systems and LLM-powered applications.
 
 ### Agentic AI, Orchestration & MCP
 
@@ -131,6 +139,7 @@ Student marks prediction notebook and Flask demonstration.
 - Creating agent workflows with orchestration frameworks, state graphs and tool integrations.
 - Working with MCP concepts and server/client configuration for connecting AI applications with tools.
 - Applying machine learning and data science methods to practical analytical problems.
+- Building foundational knowledge of AI security and the security considerations involved in LLM-powered applications.
 
 ## `05 // CONNECT`
 
